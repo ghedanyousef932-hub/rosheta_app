@@ -1,0 +1,1983 @@
+{
+  "source": "openFDA (drug/ndc.json)",
+  "fetched_at": "2026-08-06T05:39:31.027558",
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. Data is provided as-is from the U.S. FDA openFDA database.",
+  "count": 114,
+  "drugs": [
+    {
+      "id": "0573-0184",
+      "brand": "ADVIL COLD AND SINUS",
+      "generic": "ibuprofen, pseudoephedrine hydrochloride",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "CAPSULE, LIQUID FILLED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "IBUPROFEN (200 mg/1)",
+        "PSEUDOEPHEDRINE HYDROCHLORIDE (30 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "16 BLISTER PACK in 1 CARTON (0573-0184-16)  / 1 CAPSULE, LIQUID FILLED in 1 BLISTER PACK"
+    },
+    {
+      "id": "70518-2625",
+      "brand": "AMOXICILLIN AND CLAVULANATE POTASSIUM",
+      "generic": "Amoxicillin and Clavulanate Potassium",
+      "manufacturer": "REMEDYREPACK INC.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMOXICILLIN (500 mg/1)",
+        "CLAVULANATE POTASSIUM (125 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 4,
+      "firstPackage": "14 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (70518-2625-2)"
+    },
+    {
+      "id": "82868-029",
+      "brand": "ATORVASTATIN CALCIUM",
+      "generic": "ATORVASTATIN CALCIUM",
+      "manufacturer": "Northwind Health Company, LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM PROPYLENE GLYCOL SOLVATE (40 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (82868-029-30)"
+    },
+    {
+      "id": "81964-003",
+      "brand": "AUGMENTIN ES-600",
+      "generic": "amoxicillin and clavulanate potassium",
+      "manufacturer": "USAntibiotics, LLC",
+      "dosageForm": "FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMOXICILLIN (600 mg/5mL)",
+        "CLAVULANATE POTASSIUM (42.9 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "75 mL in 1 BOTTLE (81964-003-51)"
+    },
+    {
+      "id": "0573-0133",
+      "brand": "Advil",
+      "generic": "ibuprofen sodium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "IBUPROFEN SODIUM (256 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 12,
+      "firstPackage": "3000 PACKET in 1 CASE (0573-0133-01)  / 2 TABLET, COATED in 1 PACKET"
+    },
+    {
+      "id": "60687-792",
+      "brand": "Amoxicillin and Clavulanate Potassium",
+      "generic": "Amoxicillin and Clavulanate Potassium",
+      "manufacturer": "American Health Packaging",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMOXICILLIN (500 mg/1)",
+        "CLAVULANATE POTASSIUM (125 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 BLISTER PACK in 1 CARTON (60687-792-01)  / 1 TABLET, FILM COATED in 1 BLISTER PACK (60687-792-11)"
+    },
+    {
+      "id": "80425-0180",
+      "brand": "Amoxicillin and Clavulanate Potassium",
+      "generic": "Amoxicillin and Clavulanate Potassium",
+      "manufacturer": "Advanced Rx Pharmacy of Tennessee, LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CLAVULANATE POTASSIUM (875 mg/1)",
+        "AMOXICILLIN (125 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "20 TABLET, FILM COATED in 1 BOTTLE (80425-0180-1)"
+    },
+    {
+      "id": "72189-385",
+      "brand": "Amoxil",
+      "generic": "Amoxicillin Oral Susp",
+      "manufacturer": "DirectRx",
+      "dosageForm": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMOXICILLIN (400 mg/5mL)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 mL in 1 BOTTLE (72189-385-32)"
+    },
+    {
+      "id": "71297-240",
+      "brand": "Augmentin",
+      "generic": "Amoxicillin and Clavulanate Potassium",
+      "manufacturer": "Allegis Holdings, LLC",
+      "dosageForm": "FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMOXICILLIN (125 mg/5mL)",
+        "CLAVULANATE POTASSIUM (31.25 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "75 mL in 1 BOTTLE (71297-240-34)"
+    },
+    {
+      "id": "68071-3715",
+      "brand": "Azithromycin Dihydrate",
+      "generic": "Azithromycin Dihydrate",
+      "manufacturer": "NuCare Pharmaceuticals Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (250 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "4 TABLET, FILM COATED in 1 BOTTLE (68071-3715-4)"
+    },
+    {
+      "id": "70518-4105",
+      "brand": "Azithromycin Dihydrate",
+      "generic": "Azithromycin dihydrate",
+      "manufacturer": "REMEDYREPACK INC.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (500 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BLISTER PACK (70518-4105-0)"
+    },
+    {
+      "id": "67046-1502",
+      "brand": "Azithromycin Dihydrate",
+      "generic": "Azithromycin Dihydrate",
+      "manufacturer": "Coupler LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (250 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BLISTER PACK (67046-1502-3)"
+    },
+    {
+      "id": "49708-145",
+      "brand": "Bactrim",
+      "generic": "sulfamethoxazole and Trimethoprim",
+      "manufacturer": "Sun Pharmaceutical Industries, Inc",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "SULFAMETHOXAZOLE (400 mg/1)",
+        "TRIMETHOPRIM (80 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET in 1 BOTTLE, PLASTIC (49708-145-01)"
+    },
+    {
+      "id": "49708-146",
+      "brand": "Bactrim DS",
+      "generic": "sulfamethoxazole and Trimethoprim",
+      "manufacturer": "Sun Pharmaceutical Industries, Inc",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "SULFAMETHOXAZOLE (800 mg/1)",
+        "TRIMETHOPRIM (160 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET in 1 BOTTLE, PLASTIC (49708-146-01)"
+    },
+    {
+      "id": "0924-6020",
+      "brand": "Bayer Genuine Aspirin",
+      "generic": "Aspirin",
+      "manufacturer": "Acme United Corporation",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ASPIRIN (325 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "50 PACKET in 1 CARTON (0924-6020-02)  / 2 TABLET in 1 PACKET"
+    },
+    {
+      "id": "50090-6043",
+      "brand": "CIPRO HC",
+      "generic": "ciprofloxacin hydrochloride and hydrocortisone",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "SUSPENSION/ DROPS",
+      "route": [
+        "AURICULAR (OTIC)"
+      ],
+      "ingredients": [
+        "CIPROFLOXACIN HYDROCHLORIDE (2 mg/mL)",
+        "HYDROCORTISONE (10 mg/mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "10 mL in 1 BOTTLE (50090-6043-0)"
+    },
+    {
+      "id": "66758-087",
+      "brand": "CIPRO HC",
+      "generic": "ciprofloxacin hydrochloride and hydrocortisone",
+      "manufacturer": "Sandoz Inc",
+      "dosageForm": "SUSPENSION/ DROPS",
+      "route": [
+        "AURICULAR (OTIC)"
+      ],
+      "ingredients": [
+        "CIPROFLOXACIN HYDROCHLORIDE (2 mg/mL)",
+        "HYDROCORTISONE (10 mg/mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (66758-087-70)  / 10 mL in 1 BOTTLE"
+    },
+    {
+      "id": "78206-123",
+      "brand": "COZAAR",
+      "generic": "losartan potassium",
+      "manufacturer": "Organon LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOSARTAN POTASSIUM (100 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BOTTLE (78206-123-01)"
+    },
+    {
+      "id": "78206-121",
+      "brand": "COZAAR",
+      "generic": "losartan potassium",
+      "manufacturer": "Organon LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOSARTAN POTASSIUM (25 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET, FILM COATED in 1 BOTTLE (78206-121-01)"
+    },
+    {
+      "id": "78206-122",
+      "brand": "COZAAR",
+      "generic": "losartan potassium",
+      "manufacturer": "Organon LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOSARTAN POTASSIUM (50 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BOTTLE (78206-122-01)"
+    },
+    {
+      "id": "51316-399",
+      "brand": "CVS Health Vitamin A and D Skin Protectant",
+      "generic": "lanolin and petrolatum",
+      "manufacturer": "CVS Health",
+      "dosageForm": "OINTMENT",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "LANOLIN (155 mg/g)",
+        "PETROLATUM (534 mg/g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "454 g in 1 JAR (51316-399-01)"
+    },
+    {
+      "id": "71610-468",
+      "brand": "Calcitriol",
+      "generic": "Calcitriol",
+      "manufacturer": "Aphena Pharma Solutions - Tennessee, LLC",
+      "dosageForm": "CAPSULE, LIQUID FILLED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CALCITRIOL (.25 ug/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "9000 CAPSULE, LIQUID FILLED in 1 BOTTLE, PLASTIC (71610-468-09)"
+    },
+    {
+      "id": "51824-101",
+      "brand": "CareALL Acetaminophen Extra Strength",
+      "generic": "Acetaminophen",
+      "manufacturer": "New World Imports, Inc",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (500 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET in 1 BOTTLE (51824-101-01)"
+    },
+    {
+      "id": "49967-925",
+      "brand": "CeraVe Developed with Dermatologists Therapeutic Hand",
+      "generic": "Dimethicone",
+      "manufacturer": "L'Oreal USA Products Inc",
+      "dosageForm": "CREAM",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "DIMETHICONE (10 mg/g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 TUBE in 1 CARTON (49967-925-03)  / 85 g in 1 TUBE"
+    },
+    {
+      "id": "49967-911",
+      "brand": "Cerave Developed with Dermatologists Hydrating Sunscreen SPF 50 Body Lightweight, non-greasy feel 3 essential ceramides Mineral Sunscreen",
+      "generic": "Titanium dioxide and Zinc oxide",
+      "manufacturer": "L'Oreal USA Products Inc",
+      "dosageForm": "LOTION",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "TITANIUM DIOXIDE (90 mg/mL)",
+        "ZINC OXIDE (70 mg/mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 TUBE in 1 CARTON (49967-911-01)  / 150 mL in 1 TUBE"
+    },
+    {
+      "id": "49967-903",
+      "brand": "Cerave Hydrating Mineral Sunscreen Broad Spectrum SPF 30 Deep Sheer Tint",
+      "generic": "Titanium dioxide and Zinc oxide",
+      "manufacturer": "L'Oreal USA Products Inc",
+      "dosageForm": "LOTION",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "TITANIUM DIOXIDE (55 mg/mL)",
+        "ZINC OXIDE (100 mg/mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 TUBE in 1 CARTON (49967-903-01)  / 50 mL in 1 TUBE"
+    },
+    {
+      "id": "53943-205",
+      "brand": "Chewable Aspirin",
+      "generic": "ASPIRIN",
+      "manufacturer": "DISCOUNT DRUG MART",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ASPIRIN (81 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BOTTLE, PLASTIC in 1 CARTON (53943-205-01)  / 36 TABLET, CHEWABLE in 1 BOTTLE, PLASTIC"
+    },
+    {
+      "id": "50580-521",
+      "brand": "Childrens TYLENOL",
+      "generic": "Acetaminophen",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (160 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (50580-521-24)  / 24 TABLET, CHEWABLE in 1 BOTTLE"
+    },
+    {
+      "id": "50580-522",
+      "brand": "Childrens Tylenol",
+      "generic": "Acetaminophen",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (160 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (50580-522-24)  / 24 TABLET, CHEWABLE in 1 BOTTLE"
+    },
+    {
+      "id": "50419-754",
+      "brand": "Cipro",
+      "generic": "ciprofloxacin hydrochloride",
+      "manufacturer": "Bayer HealthCare Pharmaceuticals Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CIPROFLOXACIN HYDROCHLORIDE (500 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (50419-754-01)"
+    },
+    {
+      "id": "11523-0007",
+      "brand": "Claritin",
+      "generic": "loratadine",
+      "manufacturer": "Bayer HealthCare LLC.",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LORATADINE (10 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 9,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (11523-0007-1)  / 10 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "11523-4328",
+      "brand": "Claritin",
+      "generic": "Loratadine",
+      "manufacturer": "Bayer HealthCare LLC.",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LORATADINE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 8,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (11523-4328-1)  / 10 TABLET, CHEWABLE in 1 BLISTER PACK"
+    },
+    {
+      "id": "11523-4330",
+      "brand": "Claritin",
+      "generic": "loratadine",
+      "manufacturer": "Bayer HealthCare LLC.",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LORATADINE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (11523-4330-1)  / 10 TABLET, CHEWABLE in 1 BLISTER PACK"
+    },
+    {
+      "id": "50090-0224",
+      "brand": "DELSYM",
+      "generic": "Dextromethorphan",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "SUSPENSION, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "DEXTROMETHORPHAN (30 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (50090-0224-0)  / 89 mL in 1 BOTTLE"
+    },
+    {
+      "id": "63824-175",
+      "brand": "Delsym",
+      "generic": "Dextromethorphan",
+      "manufacturer": "Reckitt Benckiser LLC",
+      "dosageForm": "SUSPENSION, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "DEXTROMETHORPHAN (30 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 4,
+      "firstPackage": "2 CARTON in 1 CELLO PACK (63824-175-22)  / 1 BOTTLE in 1 CARTON / 148 mL in 1 BOTTLE"
+    },
+    {
+      "id": "72854-351",
+      "brand": "Delsym Cough",
+      "generic": "Dextromethorphan Hydrobromide",
+      "manufacturer": "Reckitt Benckiser LLC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "DEXTROMETHORPHAN HYDROBROMIDE (15 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (72854-351-20)  / 20 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "0299-4910",
+      "brand": "Differin",
+      "generic": "Adapalene",
+      "manufacturer": "Galderma Laboratories, L.P.",
+      "dosageForm": "GEL",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "ADAPALENE (1 mg/g)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 5,
+      "firstPackage": "1 TUBE in 1 BLISTER PACK (0299-4910-00)  / 2 g in 1 TUBE"
+    },
+    {
+      "id": "0299-4611",
+      "brand": "Differin 10% BPO Acne Treatment",
+      "generic": "benzoyl peroxide",
+      "manufacturer": "Galderma Laboratories, L.P.",
+      "dosageForm": "SOLUTION",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "BENZOYL PEROXIDE (10 g/100g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 TUBE in 1 BOX (0299-4611-00)  / 28 g in 1 TUBE"
+    },
+    {
+      "id": "0299-4609",
+      "brand": "Differin Acne Clearing Body Scrub",
+      "generic": "Salicylic Acid",
+      "manufacturer": "Galderma Laboratories, L.P.",
+      "dosageForm": "LIQUID",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "SALICYLIC ACID (20 mg/mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "237 mL in 1 TUBE (0299-4609-00)"
+    },
+    {
+      "id": "10356-328",
+      "brand": "Eucerin Daily Hydration",
+      "generic": "Avobenzone, Homosalate, Octisalate, Octocrylene",
+      "manufacturer": "Beiersdorf Inc",
+      "dosageForm": "LOTION",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "AVOBENZONE (2 g/100mL)",
+        "HOMOSALATE (3.4 g/100mL)",
+        "OCTISALATE (3.4 g/100mL)",
+        "OCTOCRYLENE (4.7 g/100mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "500 mL in 1 BOTTLE (10356-328-31)"
+    },
+    {
+      "id": "10356-335",
+      "brand": "Eucerin Daily Hydration",
+      "generic": "Avobenzone, Homosalate, Octisalate, Octocrylene",
+      "manufacturer": "Beiersdorf Inc",
+      "dosageForm": "CREAM",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "AVOBENZONE (3 g/100g)",
+        "HOMOSALATE (5 g/100g)",
+        "OCTISALATE (5 g/100g)",
+        "OCTOCRYLENE (9 g/100g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "226 g in 1 TUBE (10356-335-34)"
+    },
+    {
+      "id": "10356-357",
+      "brand": "Eucerin Skin Calming Itch Relief Treatment",
+      "generic": "Menthol",
+      "manufacturer": "Beiersdorf Inc",
+      "dosageForm": "LOTION",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "MENTHOL (.1 g/100mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "250 mL in 1 BOTTLE (10356-357-51)"
+    },
+    {
+      "id": "0135-0576",
+      "brand": "FLONASE ALLERGY RELIEF",
+      "generic": "fluticasone propionate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "SPRAY, METERED",
+      "route": [
+        "NASAL"
+      ],
+      "ingredients": [
+        "FLUTICASONE PROPIONATE (50 ug/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 10,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0135-0576-01)  / 30 SPRAY, METERED in 1 BOTTLE"
+    },
+    {
+      "id": "50090-6075",
+      "brand": "FLONASE SENSIMIST ALLERGY RELIEF",
+      "generic": "fluticasone furoate",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "SPRAY, METERED",
+      "route": [
+        "NASAL"
+      ],
+      "ingredients": [
+        "FLUTICASONE FUROATE (27.5 ug/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 PACKAGE (50090-6075-0)  / 120 SPRAY, METERED in 1 BOTTLE"
+    },
+    {
+      "id": "0135-0615",
+      "brand": "FLONASE SENSIMIST ALLERGY RELIEF",
+      "generic": "fluticasone furoate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "SPRAY, METERED",
+      "route": [
+        "NASAL"
+      ],
+      "ingredients": [
+        "FLUTICASONE FUROATE (27.5 ug/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 6,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0135-0615-01)  / 30 SPRAY, METERED in 1 BOTTLE"
+    },
+    {
+      "id": "0025-1942",
+      "brand": "Flagyl",
+      "generic": "metronidazole",
+      "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
+      "dosageForm": "CAPSULE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "METRONIDAZOLE (375 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 BLISTER PACK in 1 CARTON (0025-1942-34)  / 1 CAPSULE in 1 BLISTER PACK"
+    },
+    {
+      "id": "0135-0094",
+      "brand": "GAVISCON",
+      "generic": "aluminum hydroxide and magnesium carbonate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "LIQUID",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ALUMINUM HYDROXIDE (95 mg/15mL)",
+        "MAGNESIUM CARBONATE (358 mg/15mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "355 mL in 1 BOTTLE (0135-0094-41)"
+    },
+    {
+      "id": "0135-0095",
+      "brand": "GAVISCON",
+      "generic": "aluminum hydroxide and magnesium carbonate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "LIQUID",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ALUMINUM HYDROXIDE (254 mg/5mL)",
+        "MAGNESIUM CARBONATE (237.5 mg/5mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "355 mL in 1 BOTTLE (0135-0095-41)"
+    },
+    {
+      "id": "0135-0098",
+      "brand": "Gaviscon Extra Strength",
+      "generic": "aluminum hydroxide and magnesium carbonate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ALUMINUM HYDROXIDE (160 mg/1)",
+        "MAGNESIUM CARBONATE (105 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET, CHEWABLE in 1 BOTTLE (0135-0098-26)"
+    },
+    {
+      "id": "0093-7455",
+      "brand": "Glipizide and Metformin Hydrochloride",
+      "generic": "Glipizide and Metformin Hydrochloride",
+      "manufacturer": "Teva Pharmaceuticals USA, Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "GLIPIZIDE (2.5 mg/1)",
+        "METFORMIN HYDROCHLORIDE (250 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "100 TABLET, FILM COATED in 1 BOTTLE (0093-7455-01)"
+    },
+    {
+      "id": "0363-0865",
+      "brand": "Headache Relief Extra Strength",
+      "generic": "Acetaminophen, Aspirin, Caffeine",
+      "manufacturer": "Walgreens",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (250 mg/1)",
+        "ASPIRIN (250 mg/1)",
+        "CAFFEINE (65 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "250 TABLET in 1 BOTTLE, PLASTIC (0363-0865-25)"
+    },
+    {
+      "id": "50580-338",
+      "brand": "IMODIUM Multi-Symptom Relief",
+      "generic": "loperamide hydrochloride and dimethicone",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOPERAMIDE HYDROCHLORIDE (125 mg/1)",
+        "DIMETHICONE (2 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 5,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (50580-338-06)  / 6 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-317",
+      "brand": "Imodium A-D",
+      "generic": "Loperamide hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOPERAMIDE HYDROCHLORIDE (2 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 4,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (50580-317-01)  / 6 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-134",
+      "brand": "Imodium A-D",
+      "generic": "Loperamide Hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LOPERAMIDE HYDROCHLORIDE (1 mg/7.5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "120 mL in 1 BOTTLE (50580-134-04)"
+    },
+    {
+      "id": "0006-0221",
+      "brand": "JANUVIA",
+      "generic": "sitagliptin",
+      "manufacturer": "Merck Sharp & Dohme LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "SITAGLIPTIN PHOSPHATE (25 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "100 BLISTER PACK in 1 CARTON (0006-0221-28)  / 1 TABLET, FILM COATED in 1 BLISTER PACK (0006-0221-01)"
+    },
+    {
+      "id": "55154-5042",
+      "brand": "JANUVIA",
+      "generic": "sitagliptin",
+      "manufacturer": "Cardinal Health 107, LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "SITAGLIPTIN PHOSPHATE (100 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "1350 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (55154-5042-8)"
+    },
+    {
+      "id": "55154-5040",
+      "brand": "JANUVIA",
+      "generic": "sitagliptin",
+      "manufacturer": "Cardinal Health 107, LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "SITAGLIPTIN PHOSPHATE (50 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "2340 TABLET, FILM COATED in 1 BOTTLE, PLASTIC (55154-5040-8)"
+    },
+    {
+      "id": "0573-0175",
+      "brand": "JUNIOR STRENGTH ADVIL",
+      "generic": "ibuprofen",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "IBUPROFEN (100 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0573-0175-11)  / 24 TABLET, COATED in 1 BOTTLE"
+    },
+    {
+      "id": "50090-0876",
+      "brand": "Lantus",
+      "generic": "insulin glargine",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "INJECTION, SOLUTION",
+      "route": [
+        "SUBCUTANEOUS"
+      ],
+      "ingredients": [
+        "INSULIN GLARGINE (100 [iU]/mL)"
+      ],
+      "marketing": "BLA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "10 mL in 1 VIAL, GLASS (50090-0876-0)"
+    },
+    {
+      "id": "0088-2220",
+      "brand": "Lantus",
+      "generic": "insulin glargine",
+      "manufacturer": "sanofi-aventis U.S. LLC",
+      "dosageForm": "INJECTION, SOLUTION",
+      "route": [
+        "SUBCUTANEOUS"
+      ],
+      "ingredients": [
+        "INSULIN GLARGINE (100 [iU]/mL)"
+      ],
+      "marketing": "BLA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "1 VIAL, GLASS in 1 CARTON (0088-2220-33)  / 10 mL in 1 VIAL, GLASS"
+    },
+    {
+      "id": "0088-2219",
+      "brand": "Lantus Solostar",
+      "generic": "insulin glargine",
+      "manufacturer": "sanofi-aventis U.S. LLC",
+      "dosageForm": "INJECTION, SOLUTION",
+      "route": [
+        "SUBCUTANEOUS"
+      ],
+      "ingredients": [
+        "INSULIN GLARGINE (100 [iU]/mL)"
+      ],
+      "marketing": "BLA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "1 SYRINGE in 1 CARTON (0088-2219-00)  / 3 mL in 1 SYRINGE"
+    },
+    {
+      "id": "72626-2601",
+      "brand": "Ledipasvir and Sofosbuvir",
+      "generic": "Ledipasvir and Sofosbuvir",
+      "manufacturer": "Asegua Therapeutics LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LEDIPASVIR (90 mg/1)",
+        "SOFOSBUVIR (400 mg/1)"
+      ],
+      "marketing": "NDA AUTHORIZED GENERIC",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (72626-2601-1)  / 14 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "58151-158",
+      "brand": "Lipitor",
+      "generic": "atorvastatin calcium",
+      "manufacturer": "Viatris Specialty LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM TRIHYDRATE (80 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET, FILM COATED in 1 BOTTLE (58151-158-77)"
+    },
+    {
+      "id": "58151-155",
+      "brand": "Lipitor",
+      "generic": "atorvastatin calcium",
+      "manufacturer": "Viatris Specialty LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM TRIHYDRATE (10 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET, FILM COATED in 1 BOTTLE (58151-155-77)"
+    },
+    {
+      "id": "58151-156",
+      "brand": "Lipitor",
+      "generic": "atorvastatin calcium",
+      "manufacturer": "Viatris Specialty LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM TRIHYDRATE (20 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET, FILM COATED in 1 BOTTLE (58151-156-77)"
+    },
+    {
+      "id": "72854-168",
+      "brand": "MUCINEX FAST-MAX Liquid Gels Day Night Cold and Flu",
+      "generic": "Acetaminophen, Dextromethorphan Hydrobromide, and Doxylamine Succinate",
+      "manufacturer": "Reckitt Benckiser LLC",
+      "dosageForm": "KIT",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (72854-168-10)  / 1 KIT in 1 BLISTER PACK *  1 BLISTER PACK in 1 CARTON (72854-171-08)  / 8 CAPSULE, LIQUID FILLED in 1 BLISTER PACK *  1 BLISTER PACK in 1 CARTON / 4 CAPSULE, LIQUID FILLED in 1 BLISTER PACK"
+    },
+    {
+      "id": "52410-3066",
+      "brand": "MedPride EN SHIELD ALOE SOFT VITAMIN ENRICHED",
+      "generic": "ZINC OXIDE",
+      "manufacturer": "Shield Line LLC",
+      "dosageForm": "CREAM",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "ZINC OXIDE (3.8 g/100g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "99.2 g in 1 TUBE (52410-3066-4)"
+    },
+    {
+      "id": "62207-440",
+      "brand": "Metformin Hydrochloride",
+      "generic": "Metformin Hydrochloride Tablet",
+      "manufacturer": "Granules India Ltd",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "METFORMIN HYDROCHLORIDE (500 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 6,
+      "firstPackage": "100 TABLET in 1 BOTTLE (62207-440-43)"
+    },
+    {
+      "id": "17224-311",
+      "brand": "Metformin Hydrochloride Extended-Release 500mg",
+      "generic": "METFORMIN HYDROCHLORIDE",
+      "manufacturer": "Calvin Scott & Co., Inc.",
+      "dosageForm": "TABLET, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "METFORMIN HYDROCHLORIDE (500 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "28 TABLET, EXTENDED RELEASE in 1 BOTTLE (17224-311-28)"
+    },
+    {
+      "id": "63824-537",
+      "brand": "Mucinex Fast-Max Chest Congestion Honey and Berry Flavor",
+      "generic": "Guaifenesin",
+      "manufacturer": "Reckitt Benckiser LLC",
+      "dosageForm": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "GUAIFENESIN (400 mg/20mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "180 mL in 1 BOTTLE (63824-537-66)"
+    },
+    {
+      "id": "72854-166",
+      "brand": "Mucinex Fast-Max Severe Congestion and Cough and Mucinex Nighttime Cold and Flu",
+      "generic": "ACETAMINOPHEN, DEXTROMETHORPHAN HYDROBROMIDE, GUAIFENESIN, PHENYLEPHRINE HYDROCHLORIDE, and TRIPROLIDINE HYDROCHLORIDE",
+      "manufacturer": "Reckitt Benckiser LLC",
+      "dosageForm": "KIT",
+      "route": [],
+      "ingredients": [],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 KIT in 1 CARTON (72854-166-26)  *  180 mL in 1 BOTTLE (63824-540-66)  *  180 mL in 1 BOTTLE (63824-503-66)"
+    },
+    {
+      "id": "50090-1492",
+      "brand": "Nexium 24HR",
+      "generic": "esomeprazole magnesium",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "CAPSULE, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ESOMEPRAZOLE MAGNESIUM (20 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "3 BOTTLE in 1 CARTON (50090-1492-0)  / 14 CAPSULE, DELAYED RELEASE in 1 BOTTLE"
+    },
+    {
+      "id": "0573-2451",
+      "brand": "Nexium 24HR",
+      "generic": "esomeprazole magnesium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ESOMEPRAZOLE MAGNESIUM TRIHYDRATE (20 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0573-2451-14)  / 14 TABLET in 1 BOTTLE"
+    },
+    {
+      "id": "0573-2452",
+      "brand": "Nexium 24HR ClearMinis",
+      "generic": "esomeprazole magnesium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "CAPSULE, DELAYED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ESOMEPRAZOLE MAGNESIUM (20 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (0573-2452-02)  / 2 CAPSULE, DELAYED RELEASE in 1 BLISTER PACK"
+    },
+    {
+      "id": "55505-223",
+      "brand": "Nizoral Eczema Relief Cream",
+      "generic": "Colloidal Oatmeal",
+      "manufacturer": "Kramer Laboratories",
+      "dosageForm": "CREAM",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "OATMEAL (2 g/100g)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BOTTLE in 1 CARTON (55505-223-33)  / 113 g in 1 BOTTLE"
+    },
+    {
+      "id": "55505-202",
+      "brand": "Nizoral Psoriasis",
+      "generic": "Salicylic Acid",
+      "manufacturer": "Kramer Laboratories",
+      "dosageForm": "SHAMPOO",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "SALICYLIC ACID (3 g/100mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (55505-202-64)  / 325 mL in 1 BOTTLE"
+    },
+    {
+      "id": "55505-222",
+      "brand": "Nizoral Scalp Itch Relief",
+      "generic": "HYDROCORTISONE",
+      "manufacturer": "Kramer Laboratories",
+      "dosageForm": "SHAMPOO",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "HYDROCORTISONE (10 mg/mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (55505-222-29)  / 60 mL in 1 BOTTLE"
+    },
+    {
+      "id": "0069-1540",
+      "brand": "Norvasc",
+      "generic": "amlodipine besylate",
+      "manufacturer": "PFIZER LABORATORIES DIV PFIZER INC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMLODIPINE BESYLATE (10 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET in 1 BOTTLE (0069-1540-68)"
+    },
+    {
+      "id": "0069-1530",
+      "brand": "Norvasc",
+      "generic": "amlodipine besylate",
+      "manufacturer": "PFIZER LABORATORIES DIV PFIZER INC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMLODIPINE BESYLATE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "90 TABLET in 1 BOTTLE (0069-1530-68)"
+    },
+    {
+      "id": "58151-353",
+      "brand": "Norvasc",
+      "generic": "amlodipine besylate",
+      "manufacturer": "Viatris Specialty LLC",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AMLODIPINE BESYLATE (2.5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET in 1 BOTTLE (58151-353-77)"
+    },
+    {
+      "id": "0135-7011",
+      "brand": "PANADOL Extra Strength",
+      "generic": "acetaminophen",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (500 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 4,
+      "firstPackage": "2 TABLET, FILM COATED in 1 POUCH (0135-7011-01)"
+    },
+    {
+      "id": "0135-7021",
+      "brand": "PANADOL PM",
+      "generic": "acetaminophen and diphenhydramine HCl",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (500 mg/1)",
+        "DIPHENHYDRAMINE HYDROCHLORIDE (25 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "50 PACKET in 1 CARTON (0135-7021-01)  / 2 TABLET, FILM COATED in 1 PACKET"
+    },
+    {
+      "id": "0135-0607",
+      "brand": "Panadol Cold and Flu NonDrowsy",
+      "generic": "acetaminophen and phenyleprine HCl",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (325 mg/1)",
+        "PHENYLEPHRINE HYDROCHLORIDE (5 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "3 BLISTER PACK in 1 CARTON (0135-0607-02)  / 8 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "0187-4420",
+      "brand": "Pepcid",
+      "generic": "famotidine",
+      "manufacturer": "Bausch Health US LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "FAMOTIDINE (20 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "100 TABLET, FILM COATED in 1 BOTTLE (0187-4420-10)"
+    },
+    {
+      "id": "67751-202",
+      "brand": "Pepcid Complete",
+      "generic": "Famotidine, Calcium carbonate, and Magnesium hydroxide",
+      "manufacturer": "Navajo Manufacturing Company Inc",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "FAMOTIDINE (800 mg/1)",
+        "CALCIUM CARBONATE (10 mg/1)",
+        "MAGNESIUM HYDROXIDE (165 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 POUCH in 1 CARTON (67751-202-01)  / 1 TABLET, CHEWABLE in 1 POUCH"
+    },
+    {
+      "id": "66715-9822",
+      "brand": "Pepcid Complete",
+      "generic": "Famotidine, Calcium Carbonate, Magnesium Hydroxide Chewable Tablet",
+      "manufacturer": "Lil' Drug Store Products, Inc.",
+      "dosageForm": "TABLET, CHEWABLE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "MAGNESIUM HYDROXIDE (800 mg/1)",
+        "FAMOTIDINE (10 mg/1)",
+        "CALCIUM CARBONATE (165 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "2 POUCH in 1 CARTON (66715-9822-2)  / 1 TABLET, CHEWABLE in 1 POUCH"
+    },
+    {
+      "id": "0924-0123",
+      "brand": "PhysiciansCare Non Aspirin Extra Strength",
+      "generic": "Acetaminophen",
+      "manufacturer": "Acme United Corporation",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (500 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 6,
+      "firstPackage": "2 TABLET, FILM COATED in 1 PACKET (0924-0123-00)"
+    },
+    {
+      "id": "0024-1332",
+      "brand": "Plavix",
+      "generic": "clopidogrel",
+      "manufacturer": "Sanofi-Aventis U.S. LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CLOPIDOGREL BISULFATE (300 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "3 BLISTER PACK in 1 CARTON (0024-1332-30)  / 10 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "0024-1171",
+      "brand": "Plavix",
+      "generic": "clopidogrel",
+      "manufacturer": "Sanofi-Aventis U.S. LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CLOPIDOGREL BISULFATE (75 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET, FILM COATED in 1 BOTTLE (0024-1171-90)"
+    },
+    {
+      "id": "59088-178",
+      "brand": "Pretrate",
+      "generic": "Ferrous Fumarate, Folic Acid",
+      "manufacturer": "PureTek Corporation",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "MAGNESIUM OXIDE (30 mg/1)",
+        "MANGANESE SULFATE (120 mg/1)",
+        "VITAMIN A ACETATE (200 mg/1)",
+        "ASCORBIC ACID (20 ug/1)",
+        "CHOLECALCIFEROL (55 mg/1)",
+        ".ALPHA.-TOCOPHEROL ACETATE, DL- (45 ug/1)",
+        "THIAMINE MONONITRATE (10 ug/1)",
+        "RIBOFLAVIN (27 mg/1)",
+        "NIACINAMIDE (1000 ug/1)",
+        "PYRIDOXINE HYDROCHLORIDE (200 mg/1)",
+        "FOLIC ACID (2.6 mg/1)",
+        "CYANOCOBALAMIN (50 ug/1)",
+        "CALCIUM CARBONATE (20 mg/1)",
+        "FERROUS FUMARATE (150 ug/1)",
+        "ZINC OXIDE (50 mg/1)",
+        "MOLYBDENUM (3.4 mg/1)",
+        "CHOLINE BITARTRATE (70 ug/1)",
+        "SELENIUM (3 mg/1)",
+        "CHROMIUM NICOTINATE (1500 ug/1)",
+        "POTASSIUM IODIDE (25 mg/1)"
+      ],
+      "marketing": "UNAPPROVED DRUG OTHER",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "30 TABLET in 1 BOTTLE, PLASTIC (59088-178-54)"
+    },
+    {
+      "id": "0031-2059",
+      "brand": "Robitussin Honey Cough DM Day Night Value Pack",
+      "generic": "dextromethorphan HBr, guaifenesin, doxylamine succinate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "KIT",
+      "route": [],
+      "ingredients": [],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 KIT in 1 CARTON (0031-2059-01)  *  1 BOTTLE in 1 CARTON (0031-8756-12)  / 118 mL in 1 BOTTLE *  1 BOTTLE in 1 CARTON (0031-8758-12)  / 118 mL in 1 BOTTLE"
+    },
+    {
+      "id": "0031-8756",
+      "brand": "Robitussin Honey Maximum Strength Cough and Chest Congestion DM",
+      "generic": "dextromethorphan HBr, guaifenesin",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "DEXTROMETHORPHAN HYDROBROMIDE (20 mg/20mL)",
+        "GUAIFENESIN (400 mg/20mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0031-8756-12)  / 118 mL in 1 BOTTLE"
+    },
+    {
+      "id": "0031-8758",
+      "brand": "Robitussin Honey Maximum Strength Nighttime Cough DM",
+      "generic": "dextromethorphan HBr, doxylamine succinate",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "SOLUTION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "DEXTROMETHORPHAN HYDROBROMIDE (30 mg/20mL)",
+        "DOXYLAMINE SUCCINATE (12.5 mg/20mL)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0031-8758-12)  / 118 mL in 1 BOTTLE"
+    },
+    {
+      "id": "50580-436",
+      "brand": "Sudafed PE Head Congestion Plus Pain",
+      "generic": "Ibuprofen and Phenylephrine Hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "IBUPROFEN (200 mg/1)",
+        "PHENYLEPHRINE HYDROCHLORIDE (10 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (50580-436-01)  / 10 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-435",
+      "brand": "Sudafed PE Sinus Pressure Plus Pain",
+      "generic": "Acetaminophen and Phenylephrine hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ACETAMINOPHEN (325 mg/1)",
+        "PHENYLEPHRINE HYDROCHLORIDE (5 mg/1)"
+      ],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (50580-435-01)  / 12 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-434",
+      "brand": "Sudafed Sinus 12 Hour Pressure plus Pain",
+      "generic": "Naproxen sodium and Pseudoephedrine Hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, MULTILAYER, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "NAPROXEN SODIUM (220 mg/1)",
+        "PSEUDOEPHEDRINE HYDROCHLORIDE (120 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (50580-434-01)  / 8 TABLET, MULTILAYER, EXTENDED RELEASE in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-529",
+      "brand": "Tylenol Cold Plus Flu Severe Day and Tylenol Cold Plus Flu Plus Cough Night 3-Pack",
+      "generic": "acetaminophen, dextromethorphan hydrobromide, doxylamine succinate, and guaifenesin, phenylephrine hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "KIT",
+      "route": [],
+      "ingredients": [],
+      "marketing": "OTC MONOGRAPH DRUG",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 KIT in 1 PACKAGE (50580-529-01)  *  240 mL in 1 BOTTLE (50580-369-01)  *  240 mL in 1 BOTTLE, PLASTIC (50580-403-08)"
+    },
+    {
+      "id": "0067-8152",
+      "brand": "Voltaren Arthritis Pain",
+      "generic": "diclofenac sodium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "GEL",
+      "route": [
+        "TOPICAL"
+      ],
+      "ingredients": [
+        "DICLOFENAC SODIUM (10 mg/g)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 6,
+      "firstPackage": "1 TUBE in 1 CARTON (0067-8152-01)  / 20 g in 1 TUBE"
+    },
+    {
+      "id": "0067-8154",
+      "brand": "Voltaren Arthritis Pain",
+      "generic": "diclofenac sodium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "KIT",
+      "route": [],
+      "ingredients": [],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 KIT in 1 CARTON (0067-8154-01)  *  1 TUBE in 1 CARTON (0067-8152-03)  / 100 g in 1 TUBE *  1 TUBE in 1 CARTON (0067-8152-01)  / 20 g in 1 TUBE"
+    },
+    {
+      "id": "0067-8153",
+      "brand": "Voltaren Arthritis Pain",
+      "generic": "diclofenac sodium",
+      "manufacturer": "Haleon US Holdings LLC",
+      "dosageForm": "KIT",
+      "route": [],
+      "ingredients": [],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 KIT in 1 CARTON (0067-8153-01)  *  2 TUBE in 1 KIT / 150 g in 1 TUBE *  1 TUBE in 1 KIT / 50 g in 1 TUBE"
+    },
+    {
+      "id": "41167-3513",
+      "brand": "Xyzal Allergy 24HR",
+      "generic": "Levocetirizine dihydrochloride",
+      "manufacturer": "Chattem, Inc.",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LEVOCETIRIZINE DIHYDROCHLORIDE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (41167-3513-4)  / 90 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "41167-3511",
+      "brand": "Xyzal Allergy 24HR",
+      "generic": "Levocetirizine dihydrochloride",
+      "manufacturer": "Chattem, Inc.",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LEVOCETIRIZINE DIHYDROCHLORIDE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (41167-3511-2)  / 20 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "41167-3510",
+      "brand": "Xyzal Allergy 24HR",
+      "generic": "Levocetirizine dihydrochloride",
+      "manufacturer": "Chattem, Inc.",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "LEVOCETIRIZINE DIHYDROCHLORIDE (5 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 7,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (41167-3510-0)  / 10 TABLET in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-719",
+      "brand": "ZYRTEC-D",
+      "generic": "Cetirizine Hydrochloride and Pseudoephedrine Hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, FILM COATED, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CETIRIZINE HYDROCHLORIDE (5 mg/1)",
+        "PSEUDOEPHEDRINE HYDROCHLORIDE (120 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (50580-719-12)  / 6 TABLET, FILM COATED, EXTENDED RELEASE in 1 BLISTER PACK"
+    },
+    {
+      "id": "50580-728",
+      "brand": "ZYRTEC-D Allergy Plus Congestion",
+      "generic": "Cetirizine Hydrochloride and Pseudoephedrine Hydrochloride",
+      "manufacturer": "Kenvue Brands LLC",
+      "dosageForm": "TABLET, FILM COATED, EXTENDED RELEASE",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CETIRIZINE HYDROCHLORIDE (5 mg/1)",
+        "PSEUDOEPHEDRINE HYDROCHLORIDE (120 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 3,
+      "firstPackage": "2 BLISTER PACK in 1 CARTON (50580-728-12)  / 6 TABLET, FILM COATED, EXTENDED RELEASE in 1 BLISTER PACK"
+    },
+    {
+      "id": "41167-0361",
+      "brand": "Zantac 360",
+      "generic": "Famotidine",
+      "manufacturer": "Chattem, Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "FAMOTIDINE (20 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 7,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (41167-0361-0)  / 8 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "67751-214",
+      "brand": "Zantac 360",
+      "generic": "Famotidine",
+      "manufacturer": "Navajo Manufacturing Company Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "FAMOTIDINE (20 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 2,
+      "firstPackage": "1 BLISTER PACK in 1 CARTON (67751-214-01)  / 1 TABLET, FILM COATED in 1 BLISTER PACK"
+    },
+    {
+      "id": "41167-0364",
+      "brand": "Zantac 360 Cool Mint",
+      "generic": "Famotidine",
+      "manufacturer": "Chattem, Inc.",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "FAMOTIDINE (20 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (41167-0364-0)  / 25 TABLET, FILM COATED in 1 BOTTLE"
+    },
+    {
+      "id": "0069-3120",
+      "brand": "Zithromax",
+      "generic": "azithromycin dihydrate",
+      "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
+      "dosageForm": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (200 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0069-3120-19)  / 15 mL in 1 BOTTLE"
+    },
+    {
+      "id": "0069-3140",
+      "brand": "Zithromax",
+      "generic": "azithromycin dihydrate",
+      "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
+      "dosageForm": "POWDER, FOR SUSPENSION",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (200 mg/5mL)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "1 BOTTLE in 1 CARTON (0069-3140-19)  / 30 mL in 1 BOTTLE"
+    },
+    {
+      "id": "0069-3070",
+      "brand": "Zithromax",
+      "generic": "azithromycin dihydrate",
+      "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "AZITHROMYCIN DIHYDRATE (500 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 2,
+      "firstPackage": "30 TABLET, FILM COATED in 1 BOTTLE (0069-3070-30)"
+    },
+    {
+      "id": "67751-192",
+      "brand": "Zyrtec Allergy",
+      "generic": "Cetirizine Hydrochloride",
+      "manufacturer": "Navajo Manufacturing Company Incorporated",
+      "dosageForm": "TABLET, FILM COATED",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "CETIRIZINE HYDROCHLORIDE (10 mg/1)"
+      ],
+      "marketing": "NDA",
+      "productType": "HUMAN OTC DRUG",
+      "packages": 1,
+      "firstPackage": "1 POUCH in 1 CARTON (67751-192-01)  / 1 TABLET, FILM COATED in 1 POUCH"
+    },
+    {
+      "id": "50090-7727",
+      "brand": "atorvastatin calcium",
+      "generic": "atorvastatin calcium",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM TRIHYDRATE (40 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 1,
+      "firstPackage": "90 TABLET in 1 BOTTLE (50090-7727-0)"
+    },
+    {
+      "id": "50090-7726",
+      "brand": "atorvastatin calcium",
+      "generic": "atorvastatin calcium",
+      "manufacturer": "A-S Medication Solutions",
+      "dosageForm": "TABLET",
+      "route": [
+        "ORAL"
+      ],
+      "ingredients": [
+        "ATORVASTATIN CALCIUM TRIHYDRATE (40 mg/1)"
+      ],
+      "marketing": "ANDA",
+      "productType": "HUMAN PRESCRIPTION DRUG",
+      "packages": 3,
+      "firstPackage": "30 TABLET in 1 BOTTLE (50090-7726-0)"
+    }
+  ]
+}
