@@ -24,9 +24,13 @@ class DrugRepository {
   /// يجلب كل الأدوية: Firestore أولًا ثم اللقطة المحلية.
   static Future<List<DrugInfo>> getDrugs() async {
     if (firestoreConfigured) {
-      final fromFirestore = await _readFromFirestore();
-      if (fromFirestore != null && fromFirestore.isNotEmpty) {
-        return fromFirestore;
+      try {
+        final fromFirestore = await _readFromFirestore();
+        if (fromFirestore != null && fromFirestore.isNotEmpty) {
+          return fromFirestore;
+        }
+      } catch (_) {
+        // لا نُسقط الدليل عند فشل الشبكة — نقع على اللقطة المحلية.
       }
     }
     return _readFromAsset();

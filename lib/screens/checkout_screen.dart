@@ -7,7 +7,6 @@ import 'package:image_picker/image_picker.dart';
 import '../core/constants.dart';
 import '../core/format.dart';
 import '../core/theme.dart';
-import '../data/card_gateway.dart';
 import '../data/models.dart';
 import '../data/payment_service.dart';
 import '../state/cart_cubit.dart';
@@ -121,44 +120,16 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     final ordersCubit = context.read<OrdersCubit>();
     final cartCubit = context.read<CartCubit>();
     final profileCubit = context.read<ProfileCubit>();
+    // نقطة تثبيت شيت المشاركة (iPad/تابلت) — تُلتقط قبل أي await.
+    final box = context.findRenderObject() as RenderBox?;
+    final shareOrigin =
+        box != null ? box.localToGlobal(Offset.zero) & box.size : null;
 
     try {
-      if (_method == PaymentMethod.card) {
-        final ref = await _showCardSheet();
-        if (ref == null) {
-          setState(() => _submitting = false);
-          return;
-        }
-        final order = _buildOrder(PaymentMethod.card, ref, cart.items);
-        await ordersCubit.addOrder(order);
-        await cartCubit.clear();
-        await profileCubit.update(
-          name: order.name,
-          phone: order.phone,
-          address: order.address,
-        );
-        if (!mounted) return;
-        _goToSuccess(order);
-        return;
-      }
-
-      if (_method == PaymentMethod.vodafone) {
-        final ref = PaymentService.generatePaymentRef();
-        final order = _buildOrder(_method, ref, cart.items);
-        await ordersCubit.addOrder(order);
-        await cartCubit.clear();
-        await profileCubit.update(
-          name: order.name,
-          phone: order.phone,
-          address: order.address,
-        );
-        if (!mounted) return;
-        _goToSuccess(order);
-        return;
-      }
-
-      final order = _buildOrder(_method, null, cart.items);
-      final opened = await PaymentService.openWhatsAppOrder(order);
+      final ref = _method == PaymentMethod.vodafone
+          ? PaymentService.generatePaymentRef()
+          : null;
+      final order = _buildOrder(_method, ref, cart.items);
       await ordersCubit.addOrder(order);
       await cartCubit.clear();
       await profileCubit.update(
@@ -167,8 +138,14 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
         address: order.address,
       );
 
+      // توصيل الطلب للصيدلية: واتساب دائمًا، ومع صورة الروشتة عند وجودها.
+      final sent = await PaymentService.sendOrderToPharmacist(
+        order,
+        prescriptionPath: _prescriptionPath,
+        sharePositionOrigin: shareOrigin,
+      );
       if (!mounted) return;
-      _goToSuccess(order, whatsappOpened: opened);
+      _goToSuccess(order, sent: sent);
     } catch (_) {
       setState(() => _submitting = false);
       if (!mounted) return;
@@ -194,20 +171,19 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     );
   }
 
-  void _goToSuccess(Order order, {bool whatsappOpened = true}) {
+  void _goToSuccess(Order order, {bool sent = true}) {
     Navigator.of(context).pushReplacement(
       MaterialPageRoute(
-        builder: (_) =>
-            OrderSuccessScreen(order: order, whatsappOpened: whatsappOpened),
+        builder: (_) => OrderSuccessScreen(order: order, sent: sent),
       ),
     );
   }
 
-  Future<String?> _showCardSheet() async {
-    return showModalBottomSheet<String>(
-      context: context,
-      isScrollControlled: true,
-      builder: (context) => const _CardSheet(),
+  void _cardComingSoon() {
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('الدفع بالبطاقة سيُتاح قريبًا — استخدم واتساب أو فودافون كاش'),
+      ),
     );
   }
 
@@ -290,10 +266,12 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
           const SizedBox(height: 8),
           _PaymentMethodTile(
             method: PaymentMethod.card,
-            selected: _method == PaymentMethod.card,
+            selected: false,
+            enabled: false,
+            badge: 'قريبًا',
             title: 'بطاقة بنكية',
-            subtitle: 'ادفع فورًا ببطاقتك البنكية',
-            onTap: () => setState(() => _method = PaymentMethod.card),
+            subtitle: 'الدفع الفوري بالبطاقة',
+            onTap: _cardComingSoon,
           ),
           const SizedBox(height: 20),
           _OrderSummary(cart: cart),
@@ -427,6 +405,8 @@ class _PaymentMethodTile extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.onTap,
+    this.enabled = true,
+    this.badge,
   });
 
   final String method;
@@ -434,61 +414,86 @@ class _PaymentMethodTile extends StatelessWidget {
   final String title;
   final String subtitle;
   final VoidCallback onTap;
+  final bool enabled;
+  final String? badge;
 
   @override
   Widget build(BuildContext context) {
-    return Material(
-      color: selected ? AppColors.primaryLight : AppColors.card,
-      borderRadius: BorderRadius.circular(16),
-      child: InkWell(
-        onTap: onTap,
+    return Opacity(
+      opacity: enabled ? 1 : 0.6,
+      child: Material(
+        color: selected ? AppColors.primaryLight : AppColors.card,
         borderRadius: BorderRadius.circular(16),
-        child: Container(
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(
-              color: selected ? AppColors.primary : AppColors.border,
-              width: selected ? 1.6 : 1,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(16),
+          child: Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(
+                color: selected ? AppColors.primary : AppColors.border,
+                width: selected ? 1.6 : 1,
+              ),
             ),
-          ),
-          child: Row(
-            children: [
-              Text(
-                PaymentMethod.icon(method),
-                style: const TextStyle(fontSize: 24),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: const TextStyle(
-                        fontSize: 14.5,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.textPrimary,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      subtitle,
-                      style: const TextStyle(
-                        fontSize: 12,
-                        color: AppColors.textMuted,
-                      ),
-                    ),
-                  ],
+            child: Row(
+              children: [
+                Text(
+                  PaymentMethod.icon(method),
+                  style: const TextStyle(fontSize: 24),
                 ),
-              ),
-              Icon(
-                selected
-                    ? Icons.radio_button_checked_rounded
-                    : Icons.radio_button_off_rounded,
-                color: selected ? AppColors.primary : AppColors.textMuted,
-              ),
-            ],
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: const TextStyle(
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w800,
+                          color: AppColors.textPrimary,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        subtitle,
+                        style: const TextStyle(
+                          fontSize: 12,
+                          color: AppColors.textMuted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (badge != null)
+                  Container(
+                    margin: const EdgeInsets.only(left: 8),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 3,
+                    ),
+                    decoration: BoxDecoration(
+                      color: AppColors.accentLight,
+                      borderRadius: BorderRadius.circular(8),
+                    ),
+                    child: Text(
+                      badge!,
+                      style: const TextStyle(
+                        fontSize: 11,
+                        fontWeight: FontWeight.w800,
+                        color: AppColors.accent,
+                      ),
+                    ),
+                  ),
+                Icon(
+                  selected
+                      ? Icons.radio_button_checked_rounded
+                      : Icons.radio_button_off_rounded,
+                  color: selected ? AppColors.primary : AppColors.textMuted,
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -571,180 +576,6 @@ class _OrderSummary extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _CardSheet extends StatefulWidget {
-  const _CardSheet();
-
-  @override
-  State<_CardSheet> createState() => _CardSheetState();
-}
-
-class _CardSheetState extends State<_CardSheet> {
-  final _holder = TextEditingController();
-  final _number = TextEditingController();
-  final _expiry = TextEditingController();
-  final _cvv = TextEditingController();
-  bool _processing = false;
-  String? _error;
-
-  @override
-  void dispose() {
-    _holder.dispose();
-    _number.dispose();
-    _expiry.dispose();
-    _cvv.dispose();
-    super.dispose();
-  }
-
-  Future<void> _pay() async {
-    setState(() {
-      _processing = true;
-      _error = null;
-    });
-    try {
-      final ref = await CardGateway.charge(
-        CardDetails(
-          holder: _holder.text,
-          number: _number.text,
-          expiry: _expiry.text,
-          cvv: _cvv.text,
-        ),
-      );
-      if (!mounted) return;
-      Navigator.of(context).pop(ref);
-    } on CardValidationException catch (e) {
-      setState(() {
-        _processing = false;
-        _error = e.message;
-      });
-    } catch (_) {
-      setState(() {
-        _processing = false;
-        _error = 'حصل خطأ في معالجة الدفع، حاول تاني';
-      });
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final bottomInset = MediaQuery.of(context).viewInsets.bottom;
-    return Padding(
-      padding: EdgeInsets.only(
-        left: 20,
-        right: 20,
-        top: 16,
-        bottom: bottomInset + 20,
-      ),
-      child: SingleChildScrollView(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-          const Text('💳', style: TextStyle(fontSize: 36)),
-          const SizedBox(height: 6),
-          const Text(
-            'الدفع بالبطاقة',
-            style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800),
-          ),
-          const SizedBox(height: 16),
-          TextField(
-            controller: _holder,
-            decoration: const InputDecoration(
-              labelText: 'اسم حامل البطاقة',
-              prefixIcon: Icon(Icons.person_outline_rounded),
-            ),
-          ),
-          const SizedBox(height: 10),
-          TextField(
-            controller: _number,
-            keyboardType: TextInputType.number,
-            maxLength: 19,
-            onChanged: (v) {
-              final digits = v.replaceAll(' ', '');
-              final buf = StringBuffer();
-              for (var i = 0; i < digits.length; i++) {
-                if (i > 0 && i % 4 == 0) buf.write(' ');
-                buf.write(digits[i]);
-              }
-              final formatted = buf.toString();
-              if (formatted != v) {
-                _number.value = TextEditingValue(
-                  text: formatted,
-                  selection: TextSelection.collapsed(offset: formatted.length),
-                );
-              }
-            },
-            decoration: const InputDecoration(
-              labelText: 'رقم البطاقة',
-              prefixIcon: Icon(Icons.credit_card_rounded),
-              counterText: '',
-            ),
-          ),
-          Row(
-            children: [
-              Expanded(
-                child: TextField(
-                  controller: _expiry,
-                  keyboardType: TextInputType.datetime,
-                  maxLength: 5,
-                  onChanged: (v) {
-                    if (v.length == 2 && !v.contains('/')) {
-                      _expiry.text = '$v/';
-                      _expiry.selection = TextSelection.collapsed(offset: 3);
-                    }
-                  },
-                  decoration: const InputDecoration(
-                    labelText: 'MM/YY',
-                    prefixIcon: Icon(Icons.calendar_today_outlined, size: 18),
-                    counterText: '',
-                  ),
-                ),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: TextField(
-                  controller: _cvv,
-                  keyboardType: TextInputType.number,
-                  maxLength: 4,
-                  obscureText: true,
-                  decoration: const InputDecoration(
-                    labelText: 'CVV',
-                    prefixIcon: Icon(Icons.lock_outline_rounded, size: 18),
-                    counterText: '',
-                  ),
-                ),
-              ),
-            ],
-          ),
-          if (_error != null) ...[
-            const SizedBox(height: 6),
-            Text(
-              '⚠️ $_error',
-              style: const TextStyle(color: AppColors.danger, fontSize: 12.5),
-            ),
-          ],
-          const SizedBox(height: 16),
-          SizedBox(
-            width: double.infinity,
-            child: FilledButton(
-              onPressed: _processing ? null : _pay,
-              child: _processing
-                  ? const SizedBox(
-                      width: 22,
-                      height: 22,
-                      child: CircularProgressIndicator(
-                        strokeWidth: 2.5,
-                        color: Colors.white,
-                      ),
-                    )
-                  : const Text('ادفع الآن'),
-            ),
-          ),
-          ],
-        ),
       ),
     );
   }

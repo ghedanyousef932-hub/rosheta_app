@@ -7,12 +7,12 @@ import '../data/models.dart';
 import 'orders_screen.dart';
 
 class OrderSuccessScreen extends StatelessWidget {
-  const OrderSuccessScreen({super.key, required this.order, this.whatsappOpened = true});
+  const OrderSuccessScreen({super.key, required this.order, this.sent = true});
 
   final Order order;
 
-  /// هل نجح فتح واتساب عند إتمام طلب واتساب؟
-  final bool whatsappOpened;
+  /// هل نجح توصيل الطلب للصيدلية عبر واتساب (رسالة أو صورة روشتة)؟
+  final bool sent;
 
   @override
   Widget build(BuildContext context) {
@@ -70,7 +70,7 @@ class OrderSuccessScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 20),
-              _PaymentInstructions(order: order, whatsappOpened: whatsappOpened),
+              _PaymentInstructions(order: order, sent: sent),
               const Spacer(),
               SizedBox(
                 width: double.infinity,
@@ -99,10 +99,10 @@ class OrderSuccessScreen extends StatelessWidget {
 }
 
 class _PaymentInstructions extends StatelessWidget {
-  const _PaymentInstructions({required this.order, this.whatsappOpened = true});
+  const _PaymentInstructions({required this.order, this.sent = true});
 
   final Order order;
-  final bool whatsappOpened;
+  final bool sent;
 
   @override
   Widget build(BuildContext context) {
@@ -131,36 +131,46 @@ class _PaymentInstructions extends StatelessWidget {
   List<Widget> _instructions() {
     switch (order.paymentMethod) {
       case PaymentMethod.whatsapp:
-        if (!whatsappOpened) {
-          return const [
-            _Step(
+        if (!sent) {
+          return [
+            const _Step(
               emoji: '⚠️',
               text: 'ما قدرناش نفتح واتساب تلقائيًا — طلبك محفوظ في "طلباتي".',
             ),
-            _Step(
+            const _Step(
               emoji: '💬',
               text: 'من صفحة الطلبات اضغط زر واتساب لإرسال تفاصيل طلبك.',
             ),
-            _Step(
+            if (order.hasPrescription)
+              const _Step(
+                emoji: '📷',
+                text: 'أرسل صورة الروشتة مع رسالة الطلب حتى نستطيع صرفه.',
+              ),
+            const _Step(
               emoji: '🛵',
               text: 'الصيدلي هيتواصل معاك للتأكيد والتوصيل.',
             ),
-            _Step(
+            const _Step(
               emoji: '💵',
               text: 'ادفع كاش عند الاستلام.',
             ),
           ];
         }
-        return const [
-          _Step(
+        return [
+          const _Step(
             emoji: '💬',
             text: 'رسالة طلبك اتفتحت على واتساب — تأكد إنها اتسجلت.',
           ),
-          _Step(
+          if (order.hasPrescription)
+            const _Step(
+              emoji: '📷',
+              text: 'صورة الروشتة اتبعتت مع رسالة الطلب للصيدلي.',
+            ),
+          const _Step(
             emoji: '🛵',
             text: 'الصيدلي هيتواصل معاك للتأكيد والتوصيل.',
           ),
-          _Step(
+          const _Step(
             emoji: '💵',
             text: 'ادفع كاش عند الاستلام.',
           ),
@@ -198,6 +208,15 @@ class _PaymentInstructions extends StatelessWidget {
             ),
           ),
           const _Step(
+            emoji: '💬',
+            text: 'تفاصيل طلبك اتبعتت للصيدلية عبر واتساب.',
+          ),
+          if (order.hasPrescription)
+            const _Step(
+              emoji: '📷',
+              text: 'أرسل صورة الروشتة مع رسالة الطلب حتى نستطيع صرفه.',
+            ),
+          const _Step(
             emoji: '🛵',
             text: 'بعد التأكيد بيبدأ تجهيز وتوصيل طلبك.',
           ),
@@ -205,16 +224,8 @@ class _PaymentInstructions extends StatelessWidget {
       case PaymentMethod.card:
         return const [
           _Step(
-            emoji: '✅',
-            text: 'تم الدفع فورًا ببطاقتك البنكية.',
-          ),
-          _Step(
-            emoji: '🧾',
-            text: 'هيصلك إيصال الدفع مع الطلب.',
-          ),
-          _Step(
-            emoji: '🛵',
-            text: 'بيبدأ تجهيز وتوصيل طلبك دلوقتي.',
+            emoji: 'ℹ️',
+            text: 'الدفع بالبطاقة غير مفعل حاليًا — تواصل معنا عبر واتساب أو فودافون كاش.',
           ),
         ];
       default:

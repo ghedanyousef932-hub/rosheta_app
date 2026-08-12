@@ -41,7 +41,7 @@ void main() {
     expect(find.text('أضف للسلة'), findsOneWidget);
     await tester.tap(find.text('أضف للسلة'));
     await tester.pumpAndSettle();
-    await tester.pageBack();
+    await tester.tap(find.byType(BackButton).first);
     await tester.pumpAndSettle();
   }
 
@@ -89,7 +89,7 @@ void main() {
     expect(find.text('بانادول أدفانس أقراص'), findsOneWidget);
   });
 
-  testWidgets('فلو البطاقة: رقم غلط → رسالة خطأ ثم رقم سليم → نجاح', (tester) async {
+  testWidgets('فلو البطاقة: غير مفعلة → رسالة «قريبًا» ولا يُفتح شيت الدفع', (tester) async {
     await pumpApp(tester);
     await openCatalog(tester);
     await addFirstProductToCart(tester);
@@ -101,33 +101,11 @@ void main() {
 
     await tester.tap(find.text('بطاقة بنكية'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('تأكيد الطلب'));
-    await tester.pumpAndSettle();
 
-    // شيت البطاقة ظهر
-    expect(find.text('الدفع بالبطاقة'), findsOneWidget);
-
-    // رقم بطاقة خاطئ
-    final fields = find.descendant(
-      of: find.byType(BottomSheet),
-      matching: find.byType(TextField),
-    );
-    await tester.enterText(fields.at(0), 'Ahmed Ali');
-    await tester.enterText(fields.at(1), '4242424242424241');
-    await tester.enterText(fields.at(2), '12/30');
-    await tester.enterText(fields.at(3), '123');
-    await tester.tap(find.text('ادفع الآن'));
-    await tester.pumpAndSettle(const Duration(milliseconds: 300));
-    expect(find.textContaining('فشل التحقق'), findsOneWidget);
-
-    // تصحيح الرقم
-    await tester.enterText(fields.at(1), '4242424242424242');
-    await tester.tap(find.text('ادفع الآن'));
-    await tester.pumpAndSettle(const Duration(milliseconds: 2200));
-
-    expect(find.text('تم استلام طلبك! 🎉'), findsOneWidget);
-    expect(find.textContaining('مرجع الدفع'), findsOneWidget);
-    expect(find.textContaining('PC'), findsOneWidget);
+    // رسالة أن البطاقة غير مفعلة بعد
+    expect(find.textContaining('قريبًا'), findsWidgets);
+    // لا يُفتح شيت إدخال بيانات البطاقة
+    expect(find.text('الدفع بالبطاقة'), findsNothing);
   });
 
   testWidgets('التحقق من الحقول الفارغة في إتمام الطلب', (tester) async {

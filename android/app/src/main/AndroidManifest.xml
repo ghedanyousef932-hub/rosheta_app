@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- مطلوب للاتصال بالإنترنت (بحث FDA، Firestore، واتساب) في إصدار Release -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="روشتة"
         android:name="${applicationName}"

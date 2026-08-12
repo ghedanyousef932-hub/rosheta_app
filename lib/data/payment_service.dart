@@ -1,3 +1,6 @@
+import 'dart:ui';
+
+import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/constants.dart';
@@ -23,6 +26,39 @@ class PaymentService {
     return _launch(
       'https://wa.me/${AppConfig.whatsappNumber}'
       '?text=${Uri.encodeComponent(buildOrderMessage(order))}',
+    );
+  }
+
+  /// توصيل الطلب للصيدلية — هذا هو خط النقل الوحيد للطلب.
+  ///
+  /// بدون بوابة طلبات (لوحة تحكم) يصل الطلب دائمًا عبر واتساب:
+  /// - مع وجود صورة روشتة: تُشارك الصورة مرفقةً برسالة الطلب (شيت المشاركة).
+  /// - بدونها: نفتح واتساب برسالة الطلب الجاهزة.
+  /// يرجع `true` عند نجاح الفتح/المشاركة، و`false` لو فشل.
+  static Future<bool> sendOrderToPharmacist(
+    Order order, {
+    String? prescriptionPath,
+    Rect? sharePositionOrigin,
+  }) async {
+    final text = buildOrderMessage(order);
+    if (prescriptionPath != null && prescriptionPath.isNotEmpty) {
+      try {
+        await SharePlus.instance.share(
+          ShareParams(
+            text: text,
+            files: [XFile(prescriptionPath)],
+            subject: 'طلب جديد #${order.id}',
+            sharePositionOrigin: sharePositionOrigin,
+          ),
+        );
+        return true;
+      } catch (_) {
+        // فشلت المشاركة — نُسقط الصورة ونُرسل النص فقط عبر واتساب.
+      }
+    }
+    return _launch(
+      'https://wa.me/${AppConfig.whatsappNumber}'
+      '?text=${Uri.encodeComponent(text)}',
     );
   }
 
@@ -72,7 +108,7 @@ class PaymentService {
     }
     buffer.writeln('طريقة الدفع: ${PaymentMethod.label(order.paymentMethod)}');
     buffer.writeln(
-      order.hasPrescription ? '📷 روشتة طبية مرفقة مع الطلب' : '',
+      order.hasPrescription ? '📋 يوجد روشتة طبية لهذا الطلب (مرفقة بالرسالة عند الإمكان)' : '',
     );
     if (order.paymentRef != null) {
       buffer.writeln('مرجع الدفع: ${order.paymentRef}');
